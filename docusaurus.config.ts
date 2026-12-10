@@ -6,7 +6,7 @@ const config: Config = {
   title: 'Your Alarm',
   tagline: 'A flexible alarm for your routine',
   url: 'https://youralarm.github.io',
-  baseUrl: '/YourAlarmPages/',
+  baseUrl: '/',
   organizationName: 'YourAlarm',
   projectName: 'YourAlarmPages',
   onBrokenLinks: 'throw',
