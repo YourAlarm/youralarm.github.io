@@ -10,7 +10,11 @@ const config: Config = {
   organizationName: 'YourAlarm',
   projectName: 'YourAlarmPages',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'throw',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
   i18n: {
     defaultLocale: 'en',
     locales: ['en', 'de'],
@@ -26,7 +30,6 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           routeBasePath: 'docs',
-          editUrl: 'https://github.com/YourAlarm/YourAlarmPages/tree/main/',
         },
         blog: false,
         theme: {
@@ -51,6 +54,10 @@ const config: Config = {
         {
           href: 'https://github.com/YourAlarm/YourAlarmApp',
           label: 'Android app',
+          position: 'right',
+        },
+        {
+          type: 'localeDropdown',
           position: 'right',
         },
       ],

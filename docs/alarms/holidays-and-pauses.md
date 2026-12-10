@@ -16,10 +16,12 @@ alarms over a date range.
 3. In an alarm's holiday options, choose that location and enable skipping
    public holidays, school holidays, or both.
 
-Holiday dates are retrieved online from the holiday data providers used by the
-app. The locations you configure determine which calendar is checked. You can
-preview available dates and refresh region data from **Regions**. An internet
-connection is needed to retrieve or refresh this information.
+Holiday data is retrieved online from
+[OpenHolidaysAPI](https://www.openholidaysapi.org/) and
+[Nager.Date](https://date.nager.at/). Support varies by country and holiday
+type. The locations you configure determine which calendar is checked. You
+can preview available dates and refresh region data from **Regions**. An
+internet connection is needed to retrieve or refresh this information.
 
 ## Bridge-day reminders
 

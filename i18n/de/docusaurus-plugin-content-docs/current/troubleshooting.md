@@ -17,6 +17,9 @@ sidebar_position: 5
 4. Prüfe „Nicht stören“ sowie Ton- und Alarm-Lautstärke des Geräts.
 5. Prüfe die Einstellungen des Geräteherstellers zu Akku und Hintergrund-
    aktivität, falls das System die App einschränkt.
+6. Wenn der Alarmton zu hören ist, aber der Weckbildschirm nicht über dem
+   Sperrbildschirm erscheint, prüfe die Android-Einstellungen für
+   Vollbildbenachrichtigungen und den Sperrbildschirm.
 
 Die genauen Einstellungsnamen unterscheiden sich je nach Android-Version und
 Hersteller. Meldet Android, dass der Zugriff auf exakte Alarme fehlt, erteile

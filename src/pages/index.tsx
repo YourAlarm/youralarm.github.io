@@ -1,5 +1,5 @@
 import type {ReactNode} from 'react';
-import Translate from '@docusaurus/Translate';
+import Translate, {translate} from '@docusaurus/Translate';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
@@ -28,7 +28,12 @@ export default function Home(): ReactNode {
         </div>
       </header>
       <main className="container margin-vert--lg">
-        <section className={styles.grid} aria-label="Guide highlights">
+        <section
+          className={styles.grid}
+          aria-label={translate({
+            id: 'home.highlights',
+            message: 'Guide highlights',
+          })}>
           <article className={styles.card}>
             <Heading as="h2">
               <Translate id="home.scheduling">Schedules that fit real life</Translate>

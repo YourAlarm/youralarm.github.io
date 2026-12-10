@@ -14,6 +14,8 @@ sidebar_position: 5
 4. Check the phone's Do Not Disturb, sound, and alarm-volume settings.
 5. Review the device manufacturer's battery or background-activity settings if
    the system is restricting the app.
+6. If the alarm sounds but the wake-up screen does not appear over the lock
+   screen, review Android's full-screen notification and lock-screen settings.
 
 Exact setting names vary by Android version and device manufacturer. If
 Android reports that exact-alarm access is missing, grant it in system

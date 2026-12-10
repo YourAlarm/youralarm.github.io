@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "Your Alarm",
+    "description": "The title in the navbar"
+  },
+  "item.label.Guide": {
+    "message": "Anleitung",
+    "description": "Navbar item with label Guide"
+  },
+  "item.label.Android app": {
+    "message": "Android-App",
+    "description": "Navbar item with label Android app"
+  }
+}

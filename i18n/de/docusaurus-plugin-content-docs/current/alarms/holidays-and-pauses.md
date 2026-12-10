@@ -17,10 +17,13 @@ wiederkehrende Alarme für einen Zeitraum pausieren.
 3. Wähle diese Region in den Feiertagsoptionen eines Alarms aus und aktiviere
    das Überspringen gesetzlicher Feiertage, Schulferien oder beider Arten.
 
-Feiertage werden online von den Datenanbietern der App abgerufen. Die
-ausgewählten Orte bestimmen, welcher Kalender geprüft wird. Unter
-**Regionen** kannst du Feiertage anzeigen und die Daten aktualisieren. Zum
-Abrufen und Aktualisieren ist eine Internetverbindung erforderlich.
+Feiertagsdaten werden online über
+[OpenHolidaysAPI](https://www.openholidaysapi.org/) und
+[Nager.Date](https://date.nager.at/) abgerufen. Die Unterstützung variiert je
+nach Land und Feiertagsart. Die ausgewählten Orte bestimmen, welcher Kalender
+geprüft wird. Unter **Regionen** kannst du Feiertage anzeigen und die Daten
+aktualisieren. Zum Abrufen und Aktualisieren ist eine Internetverbindung
+erforderlich.
 
 ## Erinnerungen an Brückentage
 
