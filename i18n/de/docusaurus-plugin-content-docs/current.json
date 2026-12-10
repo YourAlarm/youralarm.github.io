@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "Aktuell",
+    "description": "The label for version current"
+  },
+  "sidebar.guide.category.Alarms": {
+    "message": "Alarme und Zeitpläne",
+    "description": "The label for category 'Alarms' in sidebar 'guide'"
+  },
+  "sidebar.guide.category.More features": {
+    "message": "Weitere Funktionen",
+    "description": "The label for category 'More features' in sidebar 'guide'"
+  }
+}
