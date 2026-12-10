@@ -1,0 +1,29 @@
+{
+  "home.title": {
+    "message": "Wach werden, wie es zu dir passt."
+  },
+  "home.subtitle": {
+    "message": "Ein flexibler Wecker mit individuellen Zeitplänen, Feiertagsregeln und durchdachten Weckfunktionen."
+  },
+  "home.button": {
+    "message": "Erste Schritte"
+  },
+  "home.scheduling": {
+    "message": "Zeitpläne für den Alltag"
+  },
+  "home.schedulingText": {
+    "message": "Plane einmalige, wöchentliche oder individuelle Zyklen und passe einzelne bevorstehende Termine an."
+  },
+  "home.wake": {
+    "message": "Individuell aufwachen"
+  },
+  "home.wakeText": {
+    "message": "Wähle für jeden Alarm Töne, Vibration, Herausforderungen und Gesten."
+  },
+  "home.control": {
+    "message": "Mehr Kontrolle über deine Tage"
+  },
+  "home.controlText": {
+    "message": "Überspringe konfigurierte Feiertage, pausiere ausgewählte Alarme und behalte kommende Termine im Blick."
+  }
+}
