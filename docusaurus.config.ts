@@ -5,6 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Your Alarm',
   tagline: 'A flexible alarm for your routine',
+  favicon: 'img/favicon.png',
   url: 'https://youralarm.github.io',
   baseUrl: '/',
   organizationName: 'YourAlarm',
